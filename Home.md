@@ -7,3 +7,5 @@ Je leert wat custom properties zijn en hoe je ze kan gebruiken voor slimme, cons
 
 * je hebt custom properties gebruikt en in de wiki uitgelegd hoe jouw code werkt;
 * je hebt een duidelijke structuur toegepast in jouw CSS bestand(en) en dit gedocumenteerd in de wiki;
+
+
