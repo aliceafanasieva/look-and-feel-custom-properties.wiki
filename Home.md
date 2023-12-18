@@ -15,6 +15,6 @@ Je leert wat custom properties zijn en hoe je ze kan gebruiken voor slimme, cons
 ***
 
 ## Inhoud
-* [Analyseren](https://github.com/aliceafanasieva/look-and-feel-custom-properties/wiki/Analyseren)
-* [Ontwerpen & Bouwen](https://github.com/aliceafanasieva/look-and-feel-custom-properties/wiki/Ontwerpen-&-Bouwen)
+* [_Analyseren_](https://github.com/aliceafanasieva/look-and-feel-custom-properties/wiki/Analyseren)
+* [_Ontwerpen & Bouwen_](https://github.com/aliceafanasieva/look-and-feel-custom-properties/wiki/Ontwerpen-&-Bouwen)
 
