@@ -11,9 +11,6 @@ Je leert wat custom properties zijn en hoe je ze kan gebruiken voor slimme, cons
 ### Definition of done: 
 * je hebt custom properties gebruikt en in de wiki uitgelegd hoe jouw code werkt;
 * je hebt een duidelijke structuur toegepast in jouw CSS bestand(en) en dit gedocumenteerd in de wiki;  
-  
-Ik ga tijdens deze opdracht ook mijn eigen Styleguide maken voor mijn website, omdat ik bij de eerste opzet van de Living Styleguide samen heb gewerkt met klasgenoten om een Styleguide te maken, maar omdat onze visies op hoe de website moet uitzien uitlopen en omdat we uiteindelijk toch apart aan de opdracht van client werken en niet als een groepje, zou ik liever nog een eigen Styleguide maken, die alleen nog bij mijn eigen website zal horen. 
-
 
 ***
 
