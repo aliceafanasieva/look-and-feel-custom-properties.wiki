@@ -17,7 +17,19 @@ Dit is mijn client website (deze heb ik ook vanuit repository custom-properties 
 Ik gebruik niet veel verschillende styling voor elementen in mijn website, aangezien ik de consistentie heel belangrijk vind.  
 Hier is de overzicht van elementen waarvoor ik custom properties kan gebruiken:  
 <img width="487" alt="image" src="https://github.com/aliceafanasieva/look-and-feel-custom-properties/assets/66431299/92a20f8f-c086-4703-8947-f317f736b0db">  
-* buttons kleuren en font size
+* buttons kleuren en font size 
+  
+<img width="534" alt="image" src="https://github.com/aliceafanasieva/look-and-feel-custom-properties/assets/66431299/1a27171c-3c04-4bf2-89bd-03f47b6abba4">   
+
+for styling the paragraphs  
+
+<img width="374" alt="image" src="https://github.com/aliceafanasieva/look-and-feel-custom-properties/assets/66431299/c2033c6d-5742-4846-999d-0c654e659527">   
+
+for setting the font size of buttons  
+
+<img width="374" alt="image" src="https://github.com/aliceafanasieva/look-and-feel-custom-properties/assets/66431299/596dfce9-8494-4a1d-9b98-848bfcffec70">   
+
+
 
 
 
