@@ -11,7 +11,8 @@ Het meeste herhaling in mijn code is bij de eigenschappen van de fonts, zoals si
 
 > Voorbeeld van gebruiken van de custom properties in mijn code:  
   
-<img width="303" alt="image" src="https://github.com/aliceafanasieva/look-and-feel-custom-properties/assets/66431299/0ca7bf20-1dee-4cd3-8566-80a421a8f9ff">     
+<img width="303" alt="image" src="https://github.com/aliceafanasieva/look-and-feel-custom-properties/assets/66431299/0ca7bf20-1dee-4cd3-8566-80a421a8f9ff"> 
+    
 Voor de elementen met vergelijkbare aspecten heb ik de custom properties toegepast.
 
 
